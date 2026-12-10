@@ -6,6 +6,7 @@
       "publisher": "zezba9000",
       "category": "Development",
       "description": "A small Avalonia desktop app for testing installation and launch from a published SimpleAppHub catalog.",
+      "website": "https://github.com/zezba9000/SimpleAppHub.TestApp",
       "repository": "https://github.com/zezba9000/SimpleAppHub.TestApp"
     },
     {
@@ -14,6 +15,7 @@
       "publisher": "Zaneris",
       "category": "Development",
       "description": "An open-source IDE for C# and .NET with a Roslyn-powered editor, debugger, profiler, and XAML tooling.",
+      "website": "https://passenger-ide.net/",
       "repository": "https://github.com/Zaneris/passenger",
       "packageTargets": {
         "win": {
