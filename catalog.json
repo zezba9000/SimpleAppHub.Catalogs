@@ -1,0 +1,24 @@
+{
+  "apps": [
+    {
+      "id": "simpleapphub.testapp",
+      "name": "SimpleAppHub.TestApp",
+      "publisher": "zezba9000",
+      "category": "Development",
+      "description": "A small Avalonia desktop app for testing installation and launch from a published SimpleAppHub catalog.",
+      "repository": "https://github.com/zezba9000/SimpleAppHub.TestApp",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "Release",
+          "packages": [
+            "https://github.com/zezba9000/SimpleAppHub.TestApp/releases/download/v1.0.0/winX-x64.zip",
+            "https://github.com/zezba9000/SimpleAppHub.TestApp/releases/download/v1.0.0/winX-arm64.zip",
+            "https://github.com/zezba9000/SimpleAppHub.TestApp/releases/download/v1.0.0/linuxX-x64.zip",
+            "https://github.com/zezba9000/SimpleAppHub.TestApp/releases/download/v1.0.0/linuxX-arm64.zip"
+          ]
+        }
+      ]
+    }
+  ]
+}
