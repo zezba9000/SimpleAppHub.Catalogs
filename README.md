@@ -2,15 +2,15 @@
 
 [Open the default catalog JSON](https://raw.githubusercontent.com/zezba9000/SimpleAppHub.Catalogs/main/catalog.json). [SimpleAppHub](https://github.com/zezba9000/SimpleAppHub) includes this URL by default. To add it back after removal, paste the **raw JSON URL** into **Settings → Catalog sources → Add catalog**.
 
-The catalog lists [SimpleAppHub.TestApp](https://github.com/zezba9000/SimpleAppHub.TestApp) and [Passenger IDE](https://github.com/Zaneris/passenger/releases). Select an app in the hub, choose a version, install the package for your architecture, then choose **Installed → Launch**.
+The catalog points to each app's repository. SimpleAppHub's Code Repos source reads published releases and their uploaded assets from GitHub or GitLab. This feed requires a hub with live release discovery. Older hubs can use the [last static snapshot](https://raw.githubusercontent.com/zezba9000/SimpleAppHub.Catalogs/5aaa05940d33c98735392fd4110eeea03a964bb1/catalog.json); it will not receive new releases.
 
-Passenger uses its publisher's portable Windows and macOS ZIPs and Linux `.tar.gz` archives for x64 and arm64. Its per-version `packageTargets` map tells Code Repos the platform, architecture, download URL, and executable inside each archive. The hub does not run Passenger's install scripts. Hubs without mapping support can still load TestApp but will not offer Passenger packages.
+## Packages in this feed
+- [SimpleAppHub.TestApp](https://github.com/zezba9000/SimpleAppHub.TestApp/releases) uses standard package filenames, so only `repository` is needed alongside the app's display metadata. Its v1.0.0 release has `winX-x64.zip`, `winX-arm64.zip`, `linuxX-x64.zip` and `linuxX-arm64.zip`. Each package supplies its own launcher in `metadata.xml`.
+- [Passenger IDE](https://github.com/Zaneris/passenger/releases) uses custom filenames. Its app-level `packageTargets` map names the exact portable archive for each OS and architecture and the launcher path inside it. The hub does not run hooks for these packages. Passenger has published Linux x64 and arm64 `.tar.gz` archives since v0.1.0. Its Windows and macOS portable ZIPs first appeared in v0.4.3; earlier releases offer no matching archive on those platforms. Installers, disk images and auxiliary tools are not substitutes.
 
-The version picker shows catalog entries that have a portable build for your OS. Passenger first published portable Windows and macOS ZIPs in **0.4.3**; earlier releases are listed on Linux only.
+Select an app in the hub, choose a version with a package for your OS, install the package for your architecture, then choose **Installed → Launch**.
 
-## Publishing another version
-For Passenger, run `python tools/sync_passenger.py` from this repository with Python 3 and an authenticated GitHub CLI (`gh`) on `PATH`. It refreshes the stable version history newest first, using actual uploaded assets on each tag. Review and push the `catalog.json` diff. The hub reads that catalog; it does not query Passenger's GitHub releases itself.
+## Publishing new releases
+Publish a release in the app's repository and upload its packages there. If the names and archive layout still match, no catalog edit is needed. In **Settings → Catalog sources**, select this catalog and choose **Reload selected** to refresh it.
 
-1. For a standard TestApp-style package, publish platform ZIPs with root `metadata.xml` and its launch target. For an existing portable app, use the publisher’s tagged release assets unchanged and verify the relative launch file in each archive.
-2. Prepend the new version to the app's `versions` array in `catalog.json`. Pin actual asset URLs under `releases/download/<tag>/`, not `releases/latest/`, so older versions remain installable. For nonstandard filenames, follow Passenger's `packageTargets` example and retain `"packages": []` for older readers. List only architectures that the publisher ships.
-3. Push `catalog.json` to `main`. In **Settings → Catalog sources**, select this catalog and choose **Reload selected** to pick up the change.
+For a new entry, omit `versions` to request discovery. Use TestApp as the example for standard platform ZIPs. For custom names, follow Passenger's `packageTargets`: under each platform (`win`, `mac`, `lin`) and architecture, set `asset` to the uploaded filename (not a URL) and `launch` to the executable's path relative to the archive root. The filename may include `{tag}` or `{version}`: for tag `v1.2.3`, these expand to `v1.2.3` and `1.2.3`, respectively. Only an exact filename match on that release supplies the target; a missing asset is not a download link.
