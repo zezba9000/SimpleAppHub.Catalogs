@@ -19,6 +19,53 @@
           ]
         }
       ]
+    },
+    {
+      "id": "zaneris.passenger",
+      "name": "Passenger IDE",
+      "publisher": "Zaneris",
+      "category": "Development",
+      "description": "An open-source IDE for C# and .NET with a Roslyn-powered editor, debugger, profiler, and XAML tooling.",
+      "repository": "https://github.com/Zaneris/passenger",
+      "versions": [
+        {
+          "version": "0.5.2",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "win": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.2/Passenger-windows-x64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.2/Passenger-windows-arm64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              }
+            },
+            "mac": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.2/Passenger-macos-x64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.2/Passenger-macos-arm64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              }
+            },
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.2/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.2/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        }
+      ]
     }
   ]
 }
