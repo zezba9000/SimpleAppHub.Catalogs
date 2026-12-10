@@ -64,6 +64,466 @@
               }
             }
           }
+        },
+        {
+          "version": "0.5.1",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "win": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.1/Passenger-windows-x64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.1/Passenger-windows-arm64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              }
+            },
+            "mac": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.1/Passenger-macos-x64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.1/Passenger-macos-arm64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              }
+            },
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.1/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.1/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.5.0",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "win": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.0/Passenger-windows-x64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.0/Passenger-windows-arm64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              }
+            },
+            "mac": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.0/Passenger-macos-x64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.0/Passenger-macos-arm64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              }
+            },
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.0/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.0/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.4.6",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "win": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.6/Passenger-windows-x64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.6/Passenger-windows-arm64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              }
+            },
+            "mac": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.6/Passenger-macos-x64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.6/Passenger-macos-arm64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              }
+            },
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.6/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.6/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.4.5",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "win": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.5/Passenger-windows-x64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.5/Passenger-windows-arm64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              }
+            },
+            "mac": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.5/Passenger-macos-x64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.5/Passenger-macos-arm64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              }
+            },
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.5/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.5/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.4.4",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "win": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.4/Passenger-windows-x64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.4/Passenger-windows-arm64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              }
+            },
+            "mac": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.4/Passenger-macos-x64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.4/Passenger-macos-arm64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              }
+            },
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.4/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.4/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.4.3",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "win": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.3/Passenger-windows-x64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.3/Passenger-windows-arm64-portable.zip",
+                "launch": "Passenger/Passenger.exe"
+              }
+            },
+            "mac": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.3/Passenger-macos-x64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.3/Passenger-macos-arm64.zip",
+                "launch": "Passenger/Passenger.app/Contents/MacOS/Passenger"
+              }
+            },
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.3/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.3/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.4.2",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.2/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.2/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.4.1",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.1/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.1/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.4.0",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.0/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.4.0/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.3.4",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.3.4/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.3.4/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.3.3",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.3.3/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.3.3/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.3.2",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.3.2/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.3.2/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.3.1",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.3.1/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.3.1/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.3.0",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.3.0/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.3.0/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.2.4",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.2.4/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.2.4/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.2.3",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.2.3/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.2.3/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.2.2",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.2.2/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.2.2/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.2.1",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.2.1/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.2.1/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.2.0",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.2.0/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.2.0/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
+        },
+        {
+          "version": "0.1.0",
+          "channel": "Release",
+          "packages": [],
+          "packageTargets": {
+            "lin": {
+              "x64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.1.0/Passenger-linux-x64.tar.gz",
+                "launch": "passenger/passenger"
+              },
+              "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v0.1.0/Passenger-linux-arm64.tar.gz",
+                "launch": "passenger/passenger"
+              }
+            }
+          }
         }
       ]
     }
