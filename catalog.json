@@ -59,24 +59,24 @@
       "website": "https://godotengine.org/",
       "repository": "https://github.com/godotengine/godot-builds",
       "packageTargets": {
+        "win": {
+          "x86":   { "asset": "Godot_v{tag}_win32.exe.zip",         "launch": "Godot_v{tag}_win32.exe" },
+          "x64":   { "asset": "Godot_v{tag}_win64.exe.zip",         "launch": "Godot_v{tag}_win64.exe" },
+          "arm64": { "asset": "Godot_v{tag}_windows_arm64.exe.zip", "launch": "Godot_v{tag}_windows_arm64.exe" }
+        },
         "mac": {
           "x64":   { "asset": "Godot_v{tag}_macos.x86_64.zip", "launch": "Godot.app/Contents/MacOS/Godot" },
           "arm64": { "asset": "Godot_v{tag}_macos.arm64.zip",  "launch": "Godot.app/Contents/MacOS/Godot" }
+        },
+        "lin": {
+          "x86":   { "asset": "Godot_v{tag}_linux.x86_32.zip", "launch": "Godot_v{tag}_linux.x86_32" },
+          "x64":   { "asset": "Godot_v{tag}_linux.x86_64.zip", "launch": "Godot_v{tag}_linux.x86_64" },
+          "arm":   { "asset": "Godot_v{tag}_linux.arm32.zip",  "launch": "Godot_v{tag}_linux.arm32" },
+          "arm64": { "asset": "Godot_v{tag}_linux.arm64.zip",  "launch": "Godot_v{tag}_linux.arm64" }
         }
       },
       "packageTargetFallbacks": [
         {
-          "win": {
-            "x86":   { "asset": "Godot_v{tag}_win32.exe.zip",         "launch": "Godot_v{tag}_win32.exe" },
-            "x64":   { "asset": "Godot_v{tag}_win64.exe.zip",         "launch": "Godot_v{tag}_win64.exe" },
-            "arm64": { "asset": "Godot_v{tag}_windows_arm64.exe.zip", "launch": "Godot_v{tag}_windows_arm64.exe" }
-          },
-          "lin": {
-            "x86":   { "asset": "Godot_v{tag}_linux.x86_32.zip", "launch": "Godot_v{tag}_linux.x86_32" },
-            "x64":   { "asset": "Godot_v{tag}_linux.x86_64.zip", "launch": "Godot_v{tag}_linux.x86_64" },
-            "arm":   { "asset": "Godot_v{tag}_linux.arm32.zip",  "launch": "Godot_v{tag}_linux.arm32" },
-            "arm64": { "asset": "Godot_v{tag}_linux.arm64.zip",  "launch": "Godot_v{tag}_linux.arm64" }
-          },
           "mac": {
             "x64":   { "asset": "Godot_v{tag}_macos.universal.zip", "launch": "Godot.app/Contents/MacOS/Godot" },
             "arm64": { "asset": "Godot_v{tag}_macos.universal.zip", "launch": "Godot.app/Contents/MacOS/Godot" }
